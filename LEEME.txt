@@ -1,0 +1,4 @@
+Agregue: 
+-assets/images
+-dentro de lib agregue vistas(con casi todas las vistas)
+-y modifique el archivo pubspec.yml para que me tome los iconos y los fondos
